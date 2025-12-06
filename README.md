@@ -1,6 +1,6 @@
 # Vaccination Data Analysis and Visualization Project
 
-A comprehensive public health data analysis project focusing on global vaccination coverage, disease incidence trends, and vaccination effectiveness using Python, SQL, and Power BI.
+A comprehensive public health data analysis project focusing on global vaccination coverage, disease incidence trends, and vaccination effectiveness using Python, SQL.
 
 ## 🎯 Project Overview
 
@@ -18,7 +18,6 @@ A comprehensive public health data analysis project focusing on global vaccinati
 ### Data Stack
 - **Python**: Data cleaning, EDA, statistical analysis
 - **SQL**: Database queries and data analysis
-- **Power BI**: Interactive dashboards and business intelligence
 - **Jupyter Notebooks**: Data exploration and visualization
 
 ### Key Libraries
@@ -55,10 +54,6 @@ vaccination-analysis-project/
 │   ├── queries_easy.sql              # Beginner-level queries
 │   ├── queries_medium.sql            # Intermediate queries
 │   └── queries_scenario.sql          # Business scenario queries
-├── powerbi/
-│   ├── README_PowerBI_Setup.md       # Power BI setup instructions
-│   ├── DAX_Measures.txt              # DAX formulas
-│   └── Dashboard_Specifications.md   # Dashboard design specs
 ├── .gitignore
 └── README.md
 ```
@@ -139,45 +134,11 @@ GROUP BY year
 ORDER BY year DESC;
 ```
 
-## 🎨 Power BI Dashboards
-
-### Dashboard Components (To Be Created)
-1. **KPI Cards**
-   - Overall vaccination coverage
-   - Total disease cases
-   - Average incidence rate
-   - Vaccine introduction count
-
-2. **Line Charts**
-   - Coverage trends over time
-   - Disease incidence trends
-   - Cases by year
-
-3. **Bar Charts**
-   - Top 10 countries by coverage
-   - Top 10 vaccines by usage
-   - Disease comparison
-
-4. **Map Visual**
-   - Geographic distribution of coverage
-   - Incidence rate heatmap
-
-5. **Matrix/Tables**
-   - Country-vaccine-year breakdown
-   - Detailed statistics
-
-6. **Slicers**
-   - Year filter (2010-2023)
-   - Country selector (24 countries)
-   - Vaccine filter (10 vaccines)
-   - Disease filter (5 diseases)
-
 ## 🚀 Getting Started
 
 ### Prerequisites
 - Python 3.8+
 - Jupyter Notebook
-- Power BI Desktop (for dashboard creation)
 - Git
 
 ### Installation
@@ -208,12 +169,6 @@ ORDER BY year DESC;
    ```bash
    jupyter notebook notebooks/eda_vaccination.ipynb
    ```
-
-### Power BI Setup
-1. Download Power BI Desktop from [powerbi.microsoft.com](https://powerbi.microsoft.com/desktop/)
-2. Open the project folder
-3. Connect to CSV files in `data/cleaned/`
-4. Follow Power BI setup guide in `powerbi/README_PowerBI_Setup.md`
 
 ## 📈 Key Metrics & Statistics
 
@@ -253,8 +208,6 @@ Data Cleaning & Validation
     ↓
 Cleaned Data (CSV)
     ↓
-SQL Database / Power BI Import
-    ↓
 Analysis & Visualization
     ↓
 Interactive Dashboards & Reports
@@ -287,7 +240,6 @@ By working through this project, you'll learn:
 - ✅ Statistical analysis and correlation
 - ✅ Time series analysis and forecasting
 - ✅ Data visualization best practices
-- ✅ Power BI dashboard creation
 - ✅ Business intelligence and insights generation
 
 ## 📊 Visualization Examples
@@ -321,7 +273,6 @@ This project is licensed under the MIT License - see LICENSE file for details
 
 ## 🔗 Resources
 
-- [Power BI Documentation](https://docs.microsoft.com/power-bi/)
 - [Pandas Documentation](https://pandas.pydata.org/)
 - [SQL Tutorial](https://www.w3schools.com/sql/)
 - [Data Visualization Best Practices](https://www.interaction-design.org/literature/topics/data-visualization)
@@ -329,4 +280,4 @@ This project is licensed under the MIT License - see LICENSE file for details
 ---
 
 **Last Updated**: December 2025  
-**Project Status**: ✅ Complete EDA & SQL Analysis | 🔄 Power BI Integration In Progress
+**Project Status**: ✅ Complete EDA & SQL Analysis
